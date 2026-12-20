@@ -37,7 +37,7 @@ class PredictionResponse(BaseModel):
 
 @app.get('/')
 def greet():
-    return {'Welcome to Shreyains Ai School'}
+    return {'Welcome to Tech World'}
 
 @app.post('/predict',response_model=PredictionResponse)
 def predict(data:StudentData):
